@@ -30,4 +30,5 @@ Find links to projects that use Bach to build their Java modules listed here.
 
 ## Modular projects not using Bach, yet
 
+- https://github.com/michael-simons/bikingFX
 - https://github.com/oracle/oracle-r2dbc
