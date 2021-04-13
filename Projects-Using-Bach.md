@@ -1,5 +1,3 @@
-# Projects Using Bach
-
 Find links to projects that use Bach to build their Java modules listed here.
 
 ## Libraries
