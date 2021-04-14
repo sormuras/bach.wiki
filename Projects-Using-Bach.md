@@ -25,6 +25,7 @@ Find links to projects that use Bach to build their Java modules listed here.
 - https://github.com/sormuras/bach-javafx - Bach + JavaFX (https://openjfx.io)
 - https://github.com/sormuras/bach-lwjgl - Bach + Lightweight Java Game Library (https://www.lwjgl.org)
 - https://github.com/sormuras/toccata - Tower Crush Cannon Tavern Game
+- https://github.com/michael-simons/bikingFX - A JavaFX based client for a REST application
 
 ### Demos
 
@@ -35,5 +36,4 @@ Find links to projects that use Bach to build their Java modules listed here.
 ## Modular projects not using Bach, yet
 
 - https://github.com/brunoborges/fx2048
-- https://github.com/michael-simons/bikingFX
 - https://github.com/oracle/oracle-r2dbc
