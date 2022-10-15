@@ -2,6 +2,7 @@ Find links to projects that use Bach to build their Java modules listed here.
 
 ## Libraries
 
+- https://github.com/jbee/json-streama - Java JSON structured stream processor library
 - https://github.com/jbee/purejin - Java dependency injection through code
 
 ## Applications
