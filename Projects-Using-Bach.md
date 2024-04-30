@@ -2,8 +2,8 @@ Find links to projects that use Bach to build their Java modules listed here.
 
 ## Libraries
 
-- https://github.com/jbee/json-streama - Java JSON structured stream processor library
-- https://github.com/jbee/purejin - Java dependency injection through code
+- ✅ https://github.com/jbee/json-streama - Java JSON structured stream processor library
+- ✅ https://github.com/jbee/purejin - Java dependency injection through code
 
 ## Applications
 
@@ -12,7 +12,7 @@ Find links to projects that use Bach to build their Java modules listed here.
 
 ## UNSORTED
 
-- https://github.com/sormuras/bach - Bach builds Bach
+- ✅ https://github.com/sormuras/bach - Bach builds Bach
 
 ### Libraries
 
@@ -23,10 +23,9 @@ Find links to projects that use Bach to build their Java modules listed here.
 
 - https://github.com/sormuras/bach-fxgl - Bach + FXGL (https://almasb.github.io/FXGL)
 - https://github.com/sormuras/bach-hansolos-spacefx - Bach + SpaceFX (https://github.com/HanSolo/SpaceFX)
-- https://github.com/sormuras/bach-javafx - Bach + JavaFX (https://openjfx.io)
-- https://github.com/sormuras/bach-lwjgl - Bach + Lightweight Java Game Library (https://www.lwjgl.org)
+- ✅ https://github.com/sormuras/bach-demo-javafx - Bach + JavaFX (https://openjfx.io)
+- ✅ https://github.com/sormuras/bach-demo-lwjgl - Bach + Lightweight Java Game Library (https://www.lwjgl.org)
 - https://github.com/sormuras/toccata - Tower Crush Cannon Tavern Game
-- https://github.com/michael-simons/bikingFX - A JavaFX based client for a REST application
 
 ### Demos
 
